@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rh42.github.io/sitemap.xml
